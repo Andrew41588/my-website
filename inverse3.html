@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<!DOCTYPE html>
+<html lang="en=US">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Inverse Construction Industry</title>
+    <style>
+       
+        body{
+            font-family: Arial,sans-serif;
+            margin: 0;
+            background:#f5f5f5;
+            color: dark;
+        }
+header h1 {
+    animation: fadeIn 3s ease-in-out, glow 1.5s infinite alternate;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.9); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes glow {
+    from { text-shadow: 0 0 10px #00b4d8; }
+    to { text-shadow: 0 0 25px #90e0ef; }
+}
+
+        /* Header layout: brand on left, title on right */
+
+        .brand{
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .brand-logo{
+            width: 56px;
+            height: 56px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            border-radius: 8px;
+            background: rgba(255,255,255,0.6);
+        }
+        .brand-text .company-name{
+            font-weight: 700;
+            font-size: 18px;
+        }
+        .brand-text .company-sub{
+            font-size: 12px;
+            color: #ffffff;
+        }
+        .site-title h1{
+         margin:0; 
+         font-size: 28px;
+        
+        }
+        .site-title p{
+         margin:2px 0 0 0;
+          font-size: 14px; 
+        }
+
+        @media (max-width: 720px){
+            .header-inner{ flex-direction: column; align-items: flex-start; }
+            .site-title h1{ font-size: 22px; }
+        }
+        nav {
+            background: none;
+            overflow:hidden;
+        }
+        nav a {
+
+            display: inline-block;
+            color: blue;
+            padding: 14px 16px;
+            text-align: center;
+            text-decoration:underline;
+        }
+        nav a:hover {
+            background:#ffffff;
+            color:dark;
+        }
+        .hero{
+            background-image: url(https://images.unsplash.com/photo-1485083269755-a7b559a4fe5e?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1169);
+            background-size: cover;
+            background-position: center;
+            height: 600px;
+            color: lightgrey;
+            text-align:center;
+            display: flex;
+            flex-direction: column;
+            justify-content: margin-top;
+        }
+        .hero h1 {
+            font-size: 50px;
+            background-color: rgba(0, 0, 0, 0.5);
+            padding: 40px;
+            border-radius: 10px;
+        }
+
+        section{
+            padding: 20px;
+            text-align: center;
+        }
+        .about{
+            color: darkblue;
+            font-style: italic;
+        }
+        /* Styled boxes utilities */
+        .box-grid{
+            max-width: 1000px;
+            margin: 30px auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 18px;
+            padding: 0 16px;
+            box-sizing: border-box;
+        }
+        .card{
+            background: #ffffff;
+            padding: 18px;
+            border-radius: 10px;
+            box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+            border: 1px solid rgba(0,0,0,0.06);
+            text-align: left;
+        }
+        .card h3{ margin-top:0; }
+        .card.outline{
+            background: transparent;
+            border: 2px dashed #a3c2c9;
+            box-shadow: none;
+        }
+        .card.accent{
+            background: linear-gradient(135deg,#e6f7fa,#d7eef4);
+            border-left: 6px solid #0a8a97;
+        }
+        .contact{
+            background:rgb(103, 105, 117);
+            color:auto;
+            padding: 30px;
+            border-radius: 10px;
+            max-width: 500px;
+            margin: auto;
+            box-shadow: 0 6px 18px rgba(0,0,0,0.8);
+            background-position: left;
+        
+        }
+
+        footer{
+            background: darkblue;
+            color: #ffffff;
+            text-align:inline-block;
+            padding: 5px;
+            margin-top: 10px;
+            max-height: fit-content;
+        }
+        .fa {
+  padding: 20px;
+  font-size: 30px;
+  width: 50px;
+  text-align: center;
+  text-decoration: none;
+}
+
+/* Add a hover effect if you want */
+.fa:hover {
+  opacity: 0.7;
+}
+
+/* Set a specific color for each brand */
+
+/* Facebook */
+.fa-facebook {
+    
+  background: #3B5998;
+  color: white;
+}
+
+/* Twitter */
+.fa-twitter {
+  background: #55ACEE;
+  color: white;
+
+}
+
+/* instagram */
+.fa-instagram {
+    background:#55ACEE;
+    color:white;
+}
+
+
+
+       </style>
+</head>
+<body>
+    <section class="hero">
+    <header>
+        <div class="header-inner">
+            <div class="brand">
+                <div class="brand-logo" aria-hidden="true">⛏️</div>
+                <div class="brand-text">
+                    <div class="company-name">Inverse Group </div>
+                    <div class="company-sub">Build what matters</div>
+                </div>
+            </div>
+        </div>
+<br>
+
+            <div class="site-title">
+                <h1>INVERSE CONSTRUCTION INDUSTRY</h1>
+                <p>Exceptional commitment to quality construction services</p>
+            </div>
+    </header>
+
+    <nav>
+        <a href="https://sites.google.com/view/timerportforlio/home">Portfolio</a>
+        <a href="#contact">Contact</a>
+        <a href="imagelink.html">Gallery</a>
+        <a href="#about">About</a>
+        <a href="#boxes">Services</a>
+        <a href="#2boxes">Why Choose Us</a>
+    </nav>
+</section>
+
+<!-- Styled div boxes examples -->
+<section id="boxes">
+    <h2 style="text-align:center;">Services</h2>
+    <div class="box-grid">
+        <div class="card">
+            <h3>Residential Contruction</h3>
+            <p>We specialize in designing  and constructing  modern, durable and comfortable homes  tailored
+                to meet each clients unique needs and lifestyle.Whether its a single home or housing estate ,
+                we guarantee high-quality workmanship,timely delivery and full client satisfaction.<br>
+                Our services include :
+                <br>
+                &#10004;Construction of bungalows, maisonets and apartments.
+                <br>
+                &#10004;Structural design and architectural planning.
+                <br>
+                &#10004;Plumbing, electrical and finishing works.
+                <br>
+                &#10004;Landscaping and external works.
+            </p>
+        </div>
+
+        <div class="card outline">
+            <h3>Commercial Construction</h3>
+            <p>We deliver professional construction solutions for business premises, 
+                ensuring functionality, safety and modern design.We work closely with clients 
+                to meet comercial goals, adhere to regulations and deliver on schedule.<br>
+                Our commercial projects include:<br>
+                &#10004;Office buildings and business complexes.<br>
+                &#10004;Warehouses and industrial structures.<br>
+                &#10004;Retail shops and malls.<br>
+                &#10004;Educational and health facilities.<br>
+
+            </p>
+        </div>
+
+        <div class="card accent">
+            <h3>Roads & Infrastructure</h3>
+            <p>We have the capacity and expertise to handle civil works and infrastructure projects 
+                of various sizes.We follow strict safety and quality standards to deliver reliable infrastructure 
+                that serves communities for decades<br>
+                Our services include:<br>
+                &#10004;Road construction and maintenance.<br>
+                &#10004;Drainage and sewer systems.<br>
+                &#10004;Paving, culverts and site grading.<br>
+                &#10004;Public infrastructure development.<br>
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Renovation & Remodeling</h3>
+            <p style="font-size:0.95rem;">Transform your existing structure into a modern,
+                more functional and attractive space.We combine modern design with quality 
+                materials to breath new life into old structures while maintaining safety and compliance.<br>
+                Our renovation service cover:
+                <br>
+                &#10004;Interior and exterior remodeling.
+                <br>
+                &#10004;Structural modifications and extensions.
+                <br>
+                &#10004;Roofing and ceiling upgrades.
+                <br>
+                &#10004;Painting, flooring and finishes 
+            </p>
+        </div>
+
+        <div class="card outline">
+            <h3>Project Management</h3>
+            <p>From concept to completion, we manage every aspect of your project professionally.
+                This ensures our project is completed on time, within budget and to the highest standards.<br>
+            We handle:
+            <br>
+            &#10004;Budget control and resource allocation.
+            <br>
+            &#10004;Scheduling and time management.
+            <br>
+            &#10004;Contractor supervision and quality assurance.
+            <br>
+            &#10004;Safety compliance and risk management.
+            <br>
+            &#10004;Regular progress reporting and client updates.
+        </p>
+    </div>
+
+    <div class="card accent">
+        <h3>Consultation</h3>
+        <p>Not sure where to start your building project? Our experienced team offers proffesional Consultation
+            to help you plan every detail - from designing concepts and budgeting to permits and
+             project timelines.We help you plan efficiently, avoid costly mistakes and make 
+             informed decisions before construction begins. 
+             <br>
+             Our consultation services include:<br>
+             &#10004;Design & Planning
+             <br>
+             &#10004;Budget Estimation & Cost Planning
+             <br>
+             &#10004;Project Feasibility Studies
+             <br>
+             &#10004;Material & method Recomendations
+            <br>
+            &#10004;Permit & Regulatory Guidance
+        </p>
+        </div>
+    </div>
+</section>
+
+<section id="about">
+    <h2>About Us</h2>
+    <p>INVERSE CONSTRUCTION INDUSTRY is the leading constrution company commited to quality,
+        creativity and customer satisfaction.
+         With years of experience in residential and comercial projects,
+         we bring your vision to life with profesional craftmanship and reliable service.
+        Our skilled team focuses on safety,inovation and customer satisfaction in every project we undertake.</p>
+</section>
+
+
+<section id="2boxes">
+    <h2 style="text-align:center;">Why Choose Us</h2>
+    <div class="box-grid">
+        <div class="card">
+            <h3>Experienced Professionals</h3>
+            <p>Our team consists of highly skilled professionals with years of experience in the construction industry.</p>
+        </div>
+
+        <div class="card outline">
+            <h3>Quality & Safety</h3>
+            <p>We follow strict standards to ensure durable and safe structures.</p>
+        </div>
+
+        <div class="card ">
+            <h3>Timely Delivery</h3>
+            <p>Projects completed on schedule without compromising quality.</p>
+        </div>
+
+        <div class="card outline">
+            <h3>Customer-Centered</h3>
+            <p style="font-size:0.95rem;">We prioritize our clients' needs 
+                and work collaboratively to achieve their goals and long term relationships.</p>
+        </div>
+    </div>
+</section> 
+
+<section id="contact">
+    <h2>Contact us</h2>
+    <div class="contact">
+        <form>
+            <input type="text" placeholder="Enter Name/Phone" required style="width: 100%; padding: 10px; margin: 10px 0;">
+            <input type="Email" placeholder="Enter Email" required style="width:100%; padding: 10px;
+            margin: 10px 0;">
+            <textarea placeholder="Type Your Message " rows="5" required style="width:100%; padding:10px; margin:10px 0;"></textarea>
+            <button type="submit" style="padding:10px 20px; background: #004d66; color:white; border:none;"> Send</button>
+        </form>
+    </div>
+</section>
+
+
+
+
+<footer>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+
+
+    <div class="contact-box">
+  <h2>Get in Touch</h2>
+
+  <div class="row">
+    <span>📞</span>
+    <p>+254723370945</p>
+  </div>
+
+  <div class="row">
+    <span>📧</span>
+    <p>andrewkigen34@gmail.com</p>
+  </div>
+
+  <div class="row">
+    <span>📍</span>
+    <p>Kenyata street, Eldoret</p>
+  </div>
+</div>
+<!-- Add font awesome icons -->
+<a href="#" class="fa fa-facebook"></a>
+<a href="#" class="fa fa-twitter"></a>
+   
+ <p>&copy;2025 INVERSE CONSTRUCTION INDUSTRY. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
